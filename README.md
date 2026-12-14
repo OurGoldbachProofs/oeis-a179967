@@ -1,5 +1,9 @@
 # OEIS A179967 排列计数猜想 · Permutations with large adjacent differences
 
+**首次性候选**　[OEIS A179967](https://oeis.org/A179967/internal) 记录了 Manyama 于 2026-08-09 提出的两项猜想。[主仓首次合入](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10933)为北京时间 2026-12-14 11:43:22。[本版通过 Lean 编译和公理审计](https://github.com/OurGoldbachProofs/oeis-a179967/actions/runs/49236295762)。截至 12 月 14 日，本次公开检索未找到更早的完整证明，全球优先权仍待核实。
+
+**数学影响力自评 · 一般级**　通项与普通生成函数覆盖各自猜想的全部取值范围。两者描述同一排列族，方法对其他排列族的适用性仍待研究。 此分档仅供选题参考，不代表获奖、录用或同行评议结论。
+
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181631.svg)](https://doi.org/10.5281/zenodo.25181631) · [软件归档 v1.0.0](https://zenodo.org/records/25181631) · [源码标签](https://github.com/OurGoldbachProofs/oeis-a179967/tree/v1.0.0)
 
 **Goldbach 主仓首次用 Lean 形式化证明** Manyama 关于 OEIS A179967 的两个排列计数猜想，给出 n > 5 的通项和从 n = 0 开始的普通生成函数。
