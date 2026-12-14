@@ -1,5 +1,7 @@
 # OEIS A179967 排列计数猜想 · Permutations with large adjacent differences
 
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25181631.svg)](https://doi.org/10.5281/zenodo.25181631) · [软件归档 v1.0.0](https://zenodo.org/records/25181631) · [源码标签](https://github.com/OurGoldbachProofs/oeis-a179967/tree/v1.0.0)
+
 **Goldbach 主仓首次用 Lean 形式化证明** Manyama 关于 OEIS A179967 的两个排列计数猜想，给出 n > 5 的通项和从 n = 0 开始的普通生成函数。
 
 The Goldbach project’s first verified Lean proofs for these tasks establish both of Manyama’s conjectures for OEIS A179967, covering the closed form and generating function. Priority is scoped to the upstream tasks. [Independent build and axiom checks](https://github.com/OurGoldbachProofs/oeis-a179967/actions/runs/49234156250).
@@ -55,3 +57,10 @@ Lean 4.36.0 · [依赖锁定](lake-manifest.json)。[独立 CI](https://github.c
 验收提交 [`bbe873b93e5f12504a957da27d8abf74cdeb9b64`](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/bbe873b93e5f12504a957da27d8abf74cdeb9b64)
 
 引用时请列出上表贡献者及主仓协作者、本文标题、OurGoldbachProofs（整理，2026）和所用提交版本。原证明文件按[上游快照](https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/1956ace84dc4eab736f0ef4c4689b694b8e2a80e/lean) 原样收录。[Apache-2.0](LICENSE)
+
+## 软件归档 · Software archive
+
+引用此版本请使用 [版本 DOI 10.5281/zenodo.25181631](https://doi.org/10.5281/zenodo.25181631)。跨版本引用可使用 [概念 DOI 10.5281/zenodo.25181630](https://doi.org/10.5281/zenodo.25181630)。
+
+- Git [`5caaba336508e78c1782a9d0a1329505e4488d46`](https://github.com/OurGoldbachProofs/oeis-a179967/commit/5caaba336508e78c1782a9d0a1329505e4488d46)
+- `oeis-a179967-v1.0.0.zip` · SHA-256 `adcb7780dff4613e5db9fede05ad9b7ffd18fbb3d446dff31038f3f783679c5f`
