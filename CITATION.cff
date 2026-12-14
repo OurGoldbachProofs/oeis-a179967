@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software and credit the upstream contributors in README.md."
+title: "Permutations with large adjacent differences (OEIS A179967) in Lean 4"
+type: software
+authors:
+  - name: "OurGoldbachProofs"
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/OurGoldbachProofs/oeis-a179967"

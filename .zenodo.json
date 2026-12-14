@@ -1,0 +1,26 @@
+{
+  "title": "Permutations with large adjacent differences (OEIS A179967) in Lean 4",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "OurGoldbachProofs"
+    }
+  ],
+  "description": "This software formalizes both the closed formula for n greater than five and the ordinary generating function from n equal to zero for permutations of 2n+9 elements whose adjacent differences have absolute value greater than n. It includes the upstream proof by kingsznhone and the recurrence certificates. Includes pinned Lean 4.36.0 dependencies, provenance and axiom audit commands. See the linked repository for build status.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "enumerative-combinatorics",
+    "permutations",
+    "oeis"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/OurGoldbachProofs/oeis-a179967/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
