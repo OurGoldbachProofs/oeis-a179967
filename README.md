@@ -1,6 +1,10 @@
-# 相邻差受限的排列 · Permutations with large adjacent differences
+# OEIS A179967 排列计数猜想 · Permutations with large adjacent differences
 
-**上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/bbe873b93e5f12504a957da27d8abf74cdeb9b64/lean/Conjectures/Oeis/A179967.lean) · [本仓入口](Conjectures/Oeis/A179967.lean)
+**Goldbach 主仓首次用 Lean 形式化证明** Manyama 关于 OEIS A179967 的两个排列计数猜想，给出 n > 5 的通项和从 n = 0 开始的普通生成函数。
+
+The Goldbach project’s first verified Lean proofs for these tasks establish both of Manyama’s conjectures for OEIS A179967, covering the closed form and generating function. Priority is scoped to the upstream tasks. [Independent build and axiom checks](https://github.com/OurGoldbachProofs/oeis-a179967/actions/runs/49234156250).
+
+**上游仓库**　[CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) · [原始证明](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/bbe873b93e5f12504a957da27d8abf74cdeb9b64/lean/Conjectures/Oeis/A179967.lean) · [主定理入口](Conjectures/Oeis/A179967.lean)
 
 **主仓首杀时间 · 2026 年 12 月 14 日（北京时间 UTC+8）**
 
@@ -8,7 +12,7 @@
 |---|---|---|---|
 | 通项与生成函数 | [@kingsznhone](https://github.com/kingsznhone) | 11:43:12 | [11:43:22 · #10933](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/10933) |
 
-时间取自 GitHub PR 的 `merged_at`，仅表示该任务首次核验并合入主仓。全球优先权见下文。
+“首次”按上表对应任务的主仓验收记录界定。合入时间取自 GitHub PR 的 `merged_at`，仅表示该任务首次核验并合入主仓。不据此主张全球首证。
 
 [![Lean proof and axioms](https://github.com/OurGoldbachProofs/oeis-a179967/actions/workflows/lean.yml/badge.svg)](https://github.com/OurGoldbachProofs/oeis-a179967/actions/workflows/lean.yml) · [公理检查](Audit.lean) · [逐文件来源](SOURCES.md)
 
@@ -30,6 +34,8 @@ $$
 [Left to Solve 题面](https://lefttosolve.com/p/oeis-a179967) 和 [OMA 提交](https://github.com/lefttosolve2/open-math-agents/commit/3c75c098b6a32100e47a72316feda57c7ec8f8ac) 可用于对照命题。检索截至 2026-12-14，未确认全球优先权。
 
 ## 复现 · Reproduction
+
+[首次独立构建日志](https://github.com/OurGoldbachProofs/oeis-a179967/actions/runs/49234156250) · [最新工作流记录](https://github.com/OurGoldbachProofs/oeis-a179967/actions/workflows/lean.yml)
 
 ```sh
 git clone https://github.com/OurGoldbachProofs/oeis-a179967.git
